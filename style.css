@@ -1,0 +1,135 @@
+body { background-image: url(fond.png); font-family: Arial, Helvetica, sans-serif;}
+header {
+    background-color: whitesmoke;
+    margin: 3px;
+    
+}
+header p{ 
+    font-weight:bold;
+    color: rgb(214, 41, 41);}
+nav { 
+    background-color: whitesmoke;}
+nav li { 
+    
+    display: inline-block;
+    margin: 18px;}
+nav a{ 
+    color: rgb(214, 32, 32);
+    text-decoration: none;
+}
+section img{
+    float: left;
+    margin: 18px;
+}
+section article ,aside { 
+    display: inline-block; 
+    vertical-align: top;}
+section article{ width: 70%; margin: 10px;}
+     aside {
+    background-image: url(fond_jaune2.png);
+    width: 18%;
+    border-radius: 10px;
+    color: blue;
+    background-color: rgb(160, 157, 157);
+}
+aside img{
+    width: 30px;
+    height: 15px;
+}
+section {
+     background-color: white;}
+section p{ margin: 10px;
+ padding: 10px;}
+footer{
+  
+    margin-top: 10px;
+    border: 1px solid;
+    background-color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+}
+footer p{
+    color: blue;
+
+}
+
+footer li{
+    color: blue;
+}
+
+body section1 ,footer{
+    margin: 5px;
+}
+#formation {
+width: 100%;
+padding: 10px;
+}
+
+#formation #F { 
+    background-color: whitesmoke;
+}
+#formation table th ,td{
+    border: 1px solid black;
+    padding: 5px 10px;
+}
+table{
+    background-color: rgb(237, 178, 178);
+    border-collapse: collapse;
+    margin-left: 20%;
+}
+#admission { background-color: whitesmoke;}
+footer #ad {
+    border: 13px solid blue;
+    background-color: whitesmokes;
+}
+
+/*css pour presentation*/
+section2 {
+    display: flex;
+    background-color: whitesmoke;
+    padding: 40px;
+
+
+}
+section2, article,aside{
+    display: inline-block;
+    vertical-align: top;
+}
+section2{
+    width: 70%;
+}
+section2{
+    color: rgb(27, 27, 190);
+}
+banniere1 { 
+    background-image: url(fond_jaune2.png);
+    width: 20%;
+    height: 420PX;
+    margin: 10px;
+    padding: 10px;
+    border-radius: 10px;
+}
+/*contact*/
+#contact{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    
+
+}
+form{
+    float: right;
+     width: 45%;
+    margin-top: -250px;
+    position: relative;
+    top: -250pxs;
+}
+#contact form{
+    display: inline-block; 
+    vertical-align: top;
+}
+
+
+
